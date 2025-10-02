@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Assignment Part 1</title>
+</head>
+<body>
+  <h1>JavaScript Assignment</h1>
+  <div id="output"></div>
+
+  <script>
+    let start = parseInt(prompt("Enter the starting number of the range:"));
+    let end = parseInt(prompt("Enter the ending number of the range:"));
+    let sum = 0;
+    let odds = "";
+
+    for (let i = start; i <= end; i++) {
+      sum += i;
+      if (i % 2 !== 0) {
+        odds += i + " ";
+      }
+    }
+
+    document.getElementById("output").innerHTML += "<p>Odd numbers: " + odds + "</p>";
+    document.getElementById("output").innerHTML += "<p>Sum of range = " + sum + "</p>";
+
+  </script>
+</body>
+</html>

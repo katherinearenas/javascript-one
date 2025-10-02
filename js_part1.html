@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Assignment Part 1</title>
+</head>
+<body>
+  <h1>JavaScript Assignment Part 1</h1>
+  <div id="output"></div>
+
+  <script>
+    let firstName = prompt("Enter your first name:");
+    let lastName = prompt("Enter your last name:");
+    alert("Your name is " + firstName + " " + lastName);
+
+    let children = parseInt(prompt("How many children do you have?"));
+    let childrenMessage = "";
+    if (isNaN(children) || children < 0) {
+      childrenMessage = "Invalid entry for children.";
+    } else if (children === 0) {
+      childrenMessage = "You have no children";
+    } else if (children === 1) {
+      childrenMessage = "You have 1 child";
+    } else {
+      childrenMessage = "You have " + children + " children";
+    }
+    document.getElementById("output").innerHTML += "<p>" + childrenMessage + "</p>";
+
+  </script>
+</body>
+</html>

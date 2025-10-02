@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Assignment Part 2</title>
+</head>
+<body>
+  <h1>JavaScript Assignment Part 2</h1>
+  <div id="output"></div>
+
+  <script>
+    let f = parseFloat(prompt("Enter temperature in Fahrenheit:"));
+    let celsius = (f - 32) * 5 / 9;
+    alert(f + "°F = " + celsius.toFixed(2) + "°C");
+
+    let c = parseFloat(prompt("Enter temperature in Celsius:"));
+    let fahrenheit = (c * 9 / 5) + 32;
+    alert(c + "°C = " + fahrenheit.toFixed(2) + "°F");
+  </script>
+</body>
+</html>
